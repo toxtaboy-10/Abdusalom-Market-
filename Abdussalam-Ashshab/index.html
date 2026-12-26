@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abdussalam Ashshab — tabiiy mahsulotlar</title>
+<meta name="description" content="Yog‘lar, giyohlar, kapsulalar, choylar va asallar."><link rel="icon" href="assets/logo-mark.webp">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+<script>const t=localStorage.getItem('aa-theme')||'system';document.documentElement.dataset.theme=t==='system'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):t</script>
+</head>
+<body>
+<header class="wrap head">
+  <button class="ic burger" data-menu aria-label="Menyu">☰</button>
+  <a class="logo" href="#/"><img src="assets/logo-mark.webp" alt=""><span>Abdussalam Ashshab</span></a>
+  <nav id="nav">
+    <a href="#/">Bosh sahifa</a>
+    <details><summary>Katalog</summary><div id="drop"></div></details>
+    <a href="#/sale">Aksiya</a><a href="#/new">Yangiliklar</a><a href="#/about">Biz haqimizda</a><a href="#/contact">Bog‘lanish</a>
+  </nav>
+  <input id="search" type="search" placeholder="Qidiruv..." aria-label="Qidiruv">
+  <button class="ic" id="theme"></button>
+  <a class="ic" href="#/wishlist" aria-label="Sevimlilar">♡<b id="wc"></b></a>
+  <a class="ic" href="#/cart" aria-label="Savat">🛒<b id="cc"></b></a>
+  <a class="ic" href="#/profile" aria-label="Profil">👤</a>
+</header>
+<main id="app" class="wrap"></main>
+<footer><div class="wrap">
+  <div><img class="flogo" src="assets/logo.webp" alt="Abdussalam Ashshab online magazin"><p>Abdussalam Ashshab</p></div>
+  <div><h3>Foydali havolalar</h3><a href="#/">Bosh sahifa</a><a href="#/catalog">Katalog</a><a href="#/sale">Aksiya</a></div>
+  <div><h3>Biz haqimizda</h3><a href="#/new">Yangiliklar</a><a href="#/about">Kompaniya</a><a href="#/contact">Bog‘lanish</a></div>
+  <div><h3>Ijtimoiy tarmoqlar</h3><div id="fsoc"></div></div>
+  <form id="news"><h3>Yangiliklardan xabardor bo‘ling</h3><input type="email" required placeholder="Email manzilingiz"><button>→</button></form>
+  <small>© 2026 Abdussalam Ashshab</small>
+</div></footer>
+<div id="toast" role="status"></div>
+<script src="js/products.js"></script><script src="js/app.js"></script>
+</body></html>
